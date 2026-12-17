@@ -40,7 +40,7 @@ Before connecting, check these settings on your QMX+:
    {
      "name": "Mini-QMX-ADV Stable",
      "fid": "",
-     "link": "https://raw.githubusercontent.com/ErogluTalha/Mini-QMX-ADV/main/release/v1.2.4.6/Mini-QMX-ADV_v1.2.4.6.bin"
+     "link": "https://raw.githubusercontent.com/ErogluTalha/Mini-QMX-ADV/main/release/v1.3.0.2/Mini-QMX-ADV_v1.3.0.2.bin"
    }
    ```
    Then open **M5Launcher → OTA → Favorite List → Mini-QMX-ADV Stable → Install** (or **Download** to save under `/downloads/`).

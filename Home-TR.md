@@ -40,7 +40,7 @@ Bağlantıdan önce QMX+ menüsünde şu ayarları doğrulayın:
    {
      "name": "Mini-QMX-ADV Stable",
      "fid": "",
-     "link": "https://raw.githubusercontent.com/ErogluTalha/Mini-QMX-ADV/main/release/v1.2.4.6/Mini-QMX-ADV_v1.2.4.6.bin"
+     "link": "https://raw.githubusercontent.com/ErogluTalha/Mini-QMX-ADV/main/release/v1.3.0.2/Mini-QMX-ADV_v1.3.0.2.bin"
    }
    ```
    Ardından **M5Launcher → OTA → Favorite List → Mini-QMX-ADV Stable → Install** (veya SD'ye kaydetmek için **Download**) seçin.
